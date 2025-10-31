@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Моделі та чекпойнти
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Дані
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Документи
+*.pdf
+*.docx
+*.doc
+
+# Архіви
+*.zip
+*.tar.gz
+
+# Файли з секретами
+*.txt
+!requirements.txt
+
+# Git
+.git/
